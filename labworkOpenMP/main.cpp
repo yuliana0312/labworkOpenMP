@@ -7,7 +7,7 @@
 #include <algorithm>
 #include <boost/multiprecision/cpp_dec_float.hpp>
 
-using namespace std;
+using namespace std; 
 using namespace boost::multiprecision;
 
 // ÂÅËÈÊ² ×ÈÑËÀ (100 çíàê³â)
